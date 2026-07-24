@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Olowoyo Kehinde Kelvin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Kelvin.jpeg" type="image/jpeg">
+    <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');</script>
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html">Olowoyo K. Kelvin</a></div>
+        <div style="display: flex; align-items: center; gap: 1rem; z-index: 101;">
+            <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">🌞</button>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Work</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contact-layout">
+            <div>
+                <h1 style="font-size: clamp(3rem, 5vw, 4.5rem); font-weight: 500; text-transform: uppercase; line-height: 1.1; margin-bottom: 2rem; letter-spacing: -1px;">Let's Talk About Your Project</h1>
+                <div style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border-color);">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p style="margin-bottom: 1rem; color: var(--text-muted);"><strong style="color: var(--text-main);">Email:</strong> o.kehinde9481@miva.edu.ng</p>
+                    <p style="margin-bottom: 1rem; color: var(--text-muted);"><strong style="color: var(--text-main);">Phone:</strong> (Available upon request)</p>
+                    <p style="color: var(--text-muted);"><strong style="color: var(--text-main);">Location:</strong> Lagos, Nigeria</p>
+                </div>
+            </div>
+            
+            <div class="form-container">
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name">
+                        <div class="error-msg" id="nameError" style="display:none;">Please enter your name.</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="example@domain.com">
+                        <div class="error-msg" id="emailError" style="display:none;">Please enter a valid email.</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="text" id="phone" name="phone" placeholder="Digits only (e.g., 08012345678)">
+                        <div class="error-msg" id="phoneError" style="display:none;">Please enter a valid phone number.</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Type your message"></textarea>
+                        <div class="error-msg" id="messageError" style="display:none;">Please enter a message.</div>
+                    </div>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Olowoyo Kehinde Kelvin</p>
+        <p>All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

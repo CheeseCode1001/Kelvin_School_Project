@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Olowoyo Kehinde Kelvin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Kelvin.jpeg" type="image/jpeg">
+    <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');</script>
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html">Olowoyo K. Kelvin</a></div>
+        <div style="display: flex; align-items: center; gap: 1rem; z-index: 101;">
+            <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">🌞</button>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Work</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>We create amazing web experiences.</h1>
+                <p>Hello, I am Olowoyo Kehinde Kelvin, a Software Engineering student at MIVA Open University building impactful and scalable web solutions.</p>
+            </div>
+            <img src="Kelvin.jpeg" alt="Olowoyo Kehinde Kelvin" class="profile-img">
+        </section>
+
+        <!-- Biography Section -->
+        <section style="margin-bottom: 6rem;">
+            <h2 class="section-title">Biography</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
+                <div>
+                    <h3 style="font-size: 2rem; font-weight: 500; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: -1px;">About Me</h3>
+                    <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 1rem;">I am a passionate software engineering student striving to build impactful solutions through code. My academic journey is fueled by a profound curiosity for web technologies and software architecture.</p>
+                    <p style="color: var(--text-muted); font-size: 1.05rem;">With a strong foundation in HTML, CSS, and JavaScript, I continuously seek to expand my knowledge in full-stack development. My goal is to leverage technology to solve real-world problems and create seamless user experiences.</p>
+                    <a href="about.html" class="btn" style="margin-top: 2rem;">Read Full Bio</a>
+                </div>
+                <div>
+                    <table style="margin: 0;">
+                        <tbody>
+                            <tr>
+                                <th>Student Name</th>
+                                <td>Olowoyo Kehinde Kelvin</td>
+                            </tr>
+                            <tr>
+                                <th>Student ID</th>
+                                <td>301819481</td>
+                            </tr>
+                            <tr>
+                                <th>Matric Number</th>
+                                <td>2025/A/SENG/0449</td>
+                            </tr>
+                            <tr>
+                                <th>Course</th>
+                                <td>Software Engineering</td>
+                            </tr>
+                            <tr>
+                                <th>Email</th>
+                                <td>o.kehinde9481@miva.edu.ng</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects -->
+        <section style="margin-bottom: 6rem;">
+            <h2 class="section-title">Featured Work</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="E-Commerce Platform" class="project-img">
+                    <h2 class="section-title" style="margin-bottom: 1rem;">E-Commerce Platform Mockup</h2>
+                    <p>A fully responsive e-commerce web interface designed with HTML and CSS Grid. It features a product listing, shopping cart UI, and a checkout page flow simulation.</p>
+                    <a href="projects.html" class="btn">View Details</a>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Weather Dashboard" class="project-img">
+                    <h2 class="section-title" style="margin-bottom: 1rem;">Weather Dashboard API</h2>
+                    <p>A JavaScript-powered weather application that fetches real-time climate data using a third-party API. It dynamically updates the DOM based on user search queries.</p>
+                    <a href="projects.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="projects.html" class="btn">View All Projects</a>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section style="margin-bottom: 6rem;">
+            <h2 class="section-title">Quick Answers (FAQ)</h2>
+            <div style="max-width: 800px; margin: 0 auto; border-top: 1px solid var(--border-color);">
+                <details>
+                    <summary>What services do you provide?</summary>
+                    <p>I specialize in front-end web development, including responsive design, UI/UX implementation, and interactive JavaScript web applications. I also have foundational knowledge in backend integrations.</p>
+                </details>
+                <details>
+                    <summary>How can we start a project together?</summary>
+                    <p>You can reach out to me via the contact page with your project requirements. I will review them and schedule an initial consultation to discuss goals, timelines, and deliverables.</p>
+                </details>
+                <details>
+                    <summary>Are you available for freelance work?</summary>
+                    <p>Yes, I am actively taking on freelance projects alongside my studies. I am open to part-time contracts and single-project commissions.</p>
+                </details>
+                <details>
+                    <summary>What is your typical turnaround time?</summary>
+                    <p>Turnaround time varies based on the scope and complexity of the project. A standard landing page may take 1-2 weeks, while a full web app will require more detailed planning.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <h2>Let's build something great.</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1.1rem;">Have an idea in mind? I'd love to hear about it.</p>
+            <a href="contact.html" class="btn" style="background: var(--text-main); color: var(--bg-color); font-weight: bold;">Get In Touch</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Olowoyo Kehinde Kelvin</p>
+        <p>All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

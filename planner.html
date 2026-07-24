@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Planner - Olowoyo Kehinde Kelvin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Kelvin.jpeg" type="image/jpeg">
+    <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');</script>
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html">Olowoyo K. Kelvin</a></div>
+        <div style="display: flex; align-items: center; gap: 1rem; z-index: 101;">
+            <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">🌞</button>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Work</a></li>
+                <li><a href="planner.html" class="active">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" style="padding: 4rem 0 2rem 0; border: none;">
+            <h1>Academic Planner.</h1>
+            <p style="margin-top: 1rem;">Manage your academic tasks efficiently. Add new assignments, mark them as completed, or delete them.</p>
+        </section>
+
+        <section>
+            <div class="planner-container">
+                <div class="planner-controls">
+                    <input type="text" id="taskInput" placeholder="Enter a new academic task...">
+                    <button id="addTaskBtn">Add Task</button>
+                </div>
+
+                <ul id="taskList" class="task-list" style="border-top: 1px solid var(--border-color);">
+                    <!-- Tasks injected by script.js -->
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Olowoyo Kehinde Kelvin</p>
+        <p>All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

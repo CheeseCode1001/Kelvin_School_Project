@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Olowoyo Kehinde Kelvin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Kelvin.jpeg" type="image/jpeg">
+    <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');</script>
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html">Olowoyo K. Kelvin</a></div>
+        <div style="display: flex; align-items: center; gap: 1rem; z-index: 101;">
+            <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">🌞</button>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="projects.html">Work</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" style="padding: 4rem 0 2rem 0; border: none;">
+            <h1>About Me.</h1>
+        </section>
+
+        <section>
+            <div class="grid-container">
+                <div class="card">
+                    <h2 class="section-title">Educational Background</h2>
+                    <ul>
+                        <li><strong>University:</strong> MIVA Open University</li>
+                        <li><strong>Program:</strong> B.Sc. Software Engineering</li>
+                        <li><strong>Matric Number:</strong> 2025/A/SENG/0449</li>
+                        <li><strong>Relevant Coursework:</strong> COS 106 - Introduction to Web Technologies</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h2 class="section-title">Career Aspirations</h2>
+                    <p>I aspire to become a Full-Stack Software Engineer, architecting scalable and efficient web applications. My goal is to work with leading tech companies to solve real-world problems and ultimately lead a team of innovative developers in creating futuristic technological solutions.</p>
+                </div>
+
+                <div class="card">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <ul>
+                        <li>HTML5 & Semantic Web</li>
+                        <li>CSS3, Flexbox & CSS Grid</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>Responsive Web Design</li>
+                        <li>Version Control (Git & GitHub)</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h2 class="section-title">Hobbies & Interests</h2>
+                    <p>When I'm not coding, I enjoy listening to tech podcasts, playing chess, and exploring open-source projects. Music is a big part of my coding routine.</p>
+                    <br>
+                    <p style="margin-bottom: 0.5rem; color: var(--text-main); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Focus Audio:</p>
+                    <audio controls style="width: 100%; outline: none; border-radius: 0;">
+                        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Olowoyo Kehinde Kelvin</p>
+        <p>All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
